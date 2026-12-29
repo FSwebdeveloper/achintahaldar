@@ -56,13 +56,16 @@ Please confirm availability.`;
   return (
 
     <>
-  <title>
-    {`${product.title} | Electronics & Accessories | Fswebdeveloper`}
-  </title>
+  <title>{`${product.title} | Fswebdeveloper`}</title>
 
   <meta
     name="description"
-    content={`Explore ${product.title} at Fswebdeveloper. Discover product details, features and specifications of this electronics and computer accessory.`}
+    content={`${product.title}: ${product.description}. Price ₹${product.price}. Explore and order from Fswebdeveloper.`}
+  />
+
+  <link
+    rel="canonical"
+    href={`https://achintahaldar.onrender.com/product-details/${product.id}`}
   />
 
   {/* Product Details Content */}

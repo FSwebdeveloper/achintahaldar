@@ -14,13 +14,24 @@ export default function Products() {
 
     <>
     <title>
-      Electronics & Computer Accessories | Fswebdeveloper
-    </title>
+    {category === "hearingaids"
+      ? "Hearing Aids | Fswebdeveloper"
+      : `${category.toUpperCase()} | Fswebdeveloper`}
+  </title>
 
-    <meta
-      name="description"
-      content="Explore electronics and computer accessories at Fswebdeveloper, including keyboards, mouse, monitors, SSD, RAM, HDD, UPS, cables and more."
-    />
+  <meta
+    name="description"
+    content={
+      category === "hearingaids"
+        ? "Explore Hearing Aids at Fswebdeveloper. Discover product details, features and pricing."
+        : `Explore ${category} products at Fswebdeveloper. View product details and pricing.`
+    }
+  />
+
+  <link
+    rel="canonical"
+    href={`https://achintahaldar.onrender.com/product/${encodeURIComponent(category)}`}
+  />
 
     <div>
       <div className="Extra-support-poducts"></div>
